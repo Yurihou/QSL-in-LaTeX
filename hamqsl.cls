@@ -6,6 +6,10 @@
 \RequirePackage{geometry}
 \RequirePackage[absolute,overlay]{textpos}
 \RequirePackage{calc}
+\RequirePackage{bm}
+
+\RequirePackage{amsmath}
+\RequirePackage{slashed}
 
 \def\leftSpace{0.5cm}
 
@@ -14,7 +18,7 @@
 	paperheight=90mm,
 	left=\leftSpace, 
 	right=\leftSpace,
-	top=13mm,
+	top=\leftSpace,
 	bottom=0cm
 }
 
@@ -33,6 +37,8 @@
 \newcommand\tocall[1]{\def\tocallInst{#1}}
 \newcommand\remarks[1]{Remarks: {#1}}
 \newcommand\myaddress[1]{\def\myAddr{#1}}
+
+\newcommand\zero{$\slashed{0}$}
 
 \newif\ifswl
 \newif\ifpse
@@ -61,9 +67,7 @@
 }
 
 \newcommand\makeqsltitle{
-	\begin{textblock*}{1cm}(\leftSpace,0.5cm)
-		{\Huge\mycallInst}
-	\end{textblock*}
+	{\Huge\mycallInst}
 	\begin{textblock*}{5cm}(\paperwidth-5cm-\leftSpace,0.5cm)
 		\hfill CQ Zone \mycqInst
 		
